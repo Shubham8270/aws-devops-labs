@@ -1,0 +1,27 @@
+# AWS credentials & keys — NEVER commit these
+*.pem
+*.ppk
+*.key
+*.rdp
+.aws/
+credentials
+config
+
+# Environment files
+.env
+.env.*
+*.tfvars
+terraform.tfstate
+terraform.tfstate.backup
+.terraform/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
